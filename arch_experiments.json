@@ -1,0 +1,15 @@
+{
+  "exp1": {
+    "action_base_weighted": 0.27490439742214573,
+    "action_leak_weighted": 0.27758109643226225,
+    "point_base_weighted": 0.17600794322049035,
+    "point_leak_weighted": 0.2116230935779495,
+    "point_pred_weighted": 0.1725792243776904,
+    "sgp_oof_auc_unweighted": 0.6417942681171548
+  },
+  "exp2": {
+    "train_only": 0.6558168951718008,
+    "with_oldtest": 0.6569663562725588,
+    "delta": 0.0011494611007580868
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "action_leakFalse_plain": 0.3029772915476826,
+  "action_leakFalse_weighted": 0.3034104084774046,
+  "action_leakTrue_plain": 0.30643834898268646,
+  "action_leakTrue_weighted": 0.306500657434946,
+  "point_leakFalse_plain": 0.18630489083139673,
+  "point_leakFalse_weighted": 0.18876013244260784,
+  "point_leakTrue_plain": 0.22761414264510588,
+  "point_leakTrue_weighted": 0.22917200096139073
+}

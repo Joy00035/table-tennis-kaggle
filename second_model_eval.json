@@ -1,0 +1,20 @@
+{
+  "second_action_wf1": 0.2817478882644041,
+  "second_point_wf1": 0.1846090733567581,
+  "second_sgp_wauc": 0.6572943745112513,
+  "action_dql_alone": 0.30114680960884027,
+  "action_blend_best": 0.3138846044594647,
+  "action_blend_dql_weight": 0.5,
+  "point_baseline_alone": 0.20136183754181208,
+  "point_baseline_blend_best": 0.20663122235002024,
+  "point_baseline_blend_dql_weight": 0.7000000000000001,
+  "point_hgt_alone": 0.203812706284684,
+  "point_hgt_blend_best": 0.20590276567135257,
+  "point_hgt_blend_dql_weight": 0.65,
+  "point_interaction_alone": 0.20471575170956405,
+  "point_interaction_blend_best": 0.20684823981128134,
+  "point_interaction_blend_dql_weight": 0.7000000000000001,
+  "point_avg_alone": 0.20630954317505826,
+  "point_avg_blend_best": 0.21001967860203288,
+  "point_avg_blend_dql_weight": 0.65
+}
